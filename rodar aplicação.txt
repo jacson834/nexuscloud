@@ -1,0 +1,11 @@
+# 1. Crie um ambiente virtual para isolar as dependências
+python -m venv venv
+
+# 2. Ative o ambiente virtual (Comando para Windows)
+.\venv\Scripts\activate
+
+# 3. Instale o Flask dentro do ambiente virtual
+pip install flask
+
+# 4. Execute a aplicação
+python app.py

@@ -1,0 +1,10 @@
+{
+    "admin": {
+        "senha": "1234",
+        "role": "admin"
+    },
+    "isa": {
+        "senha": "1234",
+        "role": "user"
+    }
+}

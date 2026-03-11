@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+
+}
+
+.login-box{
+
+width:90%;
+max-width:300px;
+margin:auto;
+margin-top:100px;
+padding:20px;
+background:white;
+border-radius:8px;
+
+}
+
+input{
+
+width:100%;
+padding:10px;
+margin:10px 0;
+
+}
+
+button{
+
+padding:10px 20px;
+background:#007bff;
+color:white;
+border:none;
+cursor:pointer;
+
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+ul{
+
+list-style:none;
+
+}
+
+li{
+
+padding:10px;
+
+}
+
+progress {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    color: #555;
+    padding: 0;
+    width: auto;
+}
+
+.toggle-btn:hover {
+    background: transparent;
+    color: #000;
+}
+
+.error {
+    color: red;
+    margin-bottom: 10px;
+}
